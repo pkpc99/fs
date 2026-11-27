@@ -1,0 +1,153 @@
+/* ==UserStyle==
+@name           MomoTalk theme for ClosureTalk
+@namespace      pkpc99.github.io
+@version        1.0.5
+@description    Makes the Momotalk UI look slightly more official.
+@author         pkpc99
+==/UserStyle== */
+
+@-moz-document domain("closuretalk.github.io") {
+@import url('https://fonts.upset.dev/css2?family=Noto+Sans:wght@300;500&display=swap');
+  ::-webkit-scrollbar {
+  width: 5px;
+  }
+
+  .css-1y5tiz9 {
+  padding: 0px;
+  }
+  .css-1y5tiz9 > :not(style) + :not(style) {
+  margin: 0;
+  }
+
+    .css-12nj1dh {
+    font-size: 12px;
+    font-weight: 600;
+    }
+
+    .css-18pk7oc {
+    width: 50px;
+    height: 50px;
+    }
+
+    .css-1h48b3,
+    .css-o0kyn4 {
+    font-size: 10px;
+    line-height: 10px;
+    }
+
+    .yuzu-item {
+    padding: 4px 20px 0px 16px;
+    }
+
+    .yuzu-kizuna-footer .text {
+    font-weight: 300;
+    font-family: 'Noto Sans';
+    font-size: 19px;
+    border-radius: 12px;
+    letter-spacing: .3px;
+    -webkit-text-stroke: #fff .1px;
+    background: url(https://iili.io/J3vrIBR.png), linear-gradient(to bottom, #ff92a5, #fd7f96);
+    background-size: cover;
+    background-blend-mode: luminosity;
+    }
+
+    .yuzu-kizuna-header .text,
+    .yuzu-reply-header .text {
+    font-weight: 600;
+    font-size: 21px;
+    font-family: 'Noto Sans';
+    }
+
+    .yuzu-kizuna-header {
+    padding-bottom: 5px;
+    margin-top: -5px;
+    }
+
+    .yuzu-message {
+    letter-spacing: .3px;
+    font-weight: 300;
+    -webkit-text-stroke: #fff .2px;
+    font-family: 'Noto Sans';
+    }
+
+    .yuzu-message-box {
+    max-width:100%;
+           margin-bottom: 3px;
+    }
+
+.yuzu-name {
+    color: #3f464b;
+    font-weight: 600;
+    font-family: 'Noto Sans';
+    }
+
+    .yuzu-reply-choice {
+    font-weight: 300;
+    -webkit-text-stroke: #4c5b70 .5px;
+    font-family: 'Noto Sans';
+    }
+
+    /* Reply & Relationship Story graphic from kivo.wiki  */
+    .yuzu-reply-item {
+    background: #e2edf1 url(https://iili.io/J9nG88J.png) no-repeat!important;
+    background-size: cover!important;
+    }
+
+    .yuzu-kizuna-heart {
+    background: #fceef0 url(https://iili.io/J9nGvaa.png) right no-repeat!important;
+    background-size: auto 100%!important;
+    }
+
+    .yuzu-kizuna-item svg {
+    visibility: hidden!important;
+    }
+
+ .yuzu-message-box.yuzu-avatar-message-box:before {
+    border-width: 5px 8px 5px 0;
+    left: -6px;
+    }
+
+    .yuzu-message-box.yuzu-player-box:before {
+    border-width: 5px 0 5px 8px;
+    right: -6px;
+    }
+
+    .yuzu-image-box {
+    max-width: fit-content;
+    }
+
+ .yuzu-narration-item {
+    padding: 5px;
+    margin-bottom: 10px;
+    background: #dae5e9;
+    text-align: center;
+    border-radius: 10px;
+    }
+
+    .yuzu-narration-item .text {
+    color: #4c5b70;
+    -webkit-text-stroke: #dae5e9 .1px;
+    font-family: 'Noto Sans';
+    font-size: 17px;
+    font-weight: 400;
+    }
+
+    .yuzu-kizuna-footer .text:after,
+    .yuzu-reply-choices .text:after {
+    background-color: rgb(146,149,152,.5);
+    }
+
+    .css-kcbv01 {
+    height: 40px;
+    }
+    .css-zun73v {
+    padding: 3px;
+    }
+
+    .css-9l3uo3 {
+      font-size: .8rem;
+    }
+    .css-whs3ib {
+      height: initial;
+  }
+}
